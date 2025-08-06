@@ -1,0 +1,25 @@
+2025-08-03 18:53:22,754 - controller - INFO - POST /start recevied. Starting services...
+2025-08-03 18:53:22,754 - controller - INFO - POST /stop received. Terminating services.
+2025-08-03 18:53:22,754 - controller - INFO - GET /status requested.
+2025-08-05 11:25:47,560 - controller - INFO - POST /start recevied. Starting services...
+2025-08-05 11:25:47,560 - controller - INFO - POST /stop received. Terminating services.
+2025-08-05 11:25:47,560 - controller - INFO - GET /status requested.
+2025-08-05 11:30:12,284 - controller - INFO - POST /start recevied. Starting services...
+2025-08-05 11:30:12,284 - controller - INFO - POST /stop received. Terminating services.
+2025-08-05 11:30:12,285 - controller - INFO - GET /status requested.
+2025-08-05 11:31:41,947 - controller - INFO - POST /start recevied. Starting services...
+2025-08-05 11:31:41,947 - controller - INFO - POST /stop received. Terminating services.
+2025-08-05 11:31:41,947 - controller - INFO - GET /status requested.
+2025-08-05 17:03:13,647 - controller - INFO - POST /start received. Starting services...
+2025-08-05 17:03:13,657 - controller - INFO - Started simulator with PID 3636
+2025-08-05 17:03:13,668 - controller - INFO - Started consumer with PID 23804
+2025-08-05 17:03:13,678 - controller - INFO - Started reader with PID 18984
+2025-08-05 17:03:15,233 - controller - INFO - POST /start received. Starting services...
+2025-08-05 17:03:15,237 - controller - INFO - Started simulator with PID 20976
+2025-08-05 17:03:15,244 - controller - INFO - Started consumer with PID 22572
+2025-08-05 17:03:15,250 - controller - INFO - Started reader with PID 24112
+2025-08-05 17:03:16,642 - controller - INFO - POST /start received. Starting services...
+2025-08-05 17:03:16,647 - controller - INFO - Started simulator with PID 596
+2025-08-05 17:03:16,654 - controller - INFO - Started consumer with PID 26064
+2025-08-05 17:03:16,660 - controller - INFO - Started reader with PID 10620
+2025-08-05 17:03:36,184 - controller - INFO - GET /status requested.
